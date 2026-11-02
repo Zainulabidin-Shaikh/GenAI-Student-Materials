@@ -36,9 +36,9 @@ For Day 9, follow [the image data steps](day-09/data/README.md) first. Image tra
 | 02 | Python Basics: Values, Choices, Loops and Functions | [Handout](day-02/handout.pdf) / [Notebook 1](day-02/notebooks/part-1.ipynb) / [Notebook 2](day-02/notebooks/part-2.ipynb) / [Notebook 3](day-02/notebooks/part-3.ipynb) |
 | 03 | Pandas: Read and Clean Tables (with NumPy introduction) | [Handout](day-03/handout.pdf) / [Notebook](day-03/notebooks/practice.ipynb) |
 | 04 | Simple Charts with Matplotlib and Seaborn | [Handout](day-04/handout.pdf) / [Notebook](day-04/notebooks/practice.ipynb) |
-| 05 | Linear Regression: Predict a Number | [Handout](day-05/handout.pdf) / [Notebook](day-05/notebooks/practice.ipynb) |
-| 06 | Logistic Regression: Choose a Class | [Handout](day-06/handout.pdf) / [Notebook](day-06/notebooks/practice.ipynb) |
-| 07 | KNN: Learn From Nearby Examples | [Handout](day-07/handout.pdf) / [Notebook](day-07/notebooks/practice.ipynb) |
+| 05 | Simple Linear Regression: CGPA and Placement | [Handout](day-05/handout.pdf) / [Notebook](day-05/notebooks/practice.ipynb) |
+| 06 | Multiple Linear Regression and Regression Metrics | Materials in preparation |
+| 07 | Logistic Regression: Choose a Class | [Handout](day-07/handout.pdf) / [Notebook](day-07/notebooks/practice.ipynb) |
 | 08 | Neural Networks: From Inputs to Predictions | [Handout](day-08/handout.pdf) / [Notebook](day-08/notebooks/practice.ipynb) |
 | 09 | CNN: Learn Patterns in Images | [Handout](day-09/handout.pdf) / [Notebook](day-09/notebooks/practice.ipynb) |
 | 10 | RNN: Read Text in Order | [Handout](day-10/handout.pdf) / [Notebook](day-10/notebooks/practice.ipynb) |
