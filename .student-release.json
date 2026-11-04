@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "source_commit": "71226ee05756f1e456acf465f72b449ecbd49670",
+  "source_commit": "bb1bdc231fc42c4a85ebb499634960e1fafc7370",
   "handout_sources": {
     "materials/day-01/handouts/day-01-handout-01-setup-and-ai-foundations.html": "e63db191ba159a315b0487baa8b4ee5832dc8d06bf23fc75666dac3aa777a543",
     "materials/day-02/handouts/day-02-handout-01-python-essentials.html": "70a145755c99401d6708d5ce9fe933166ebd44df2da618380f12f70541f3507f",
@@ -8,7 +8,7 @@
     "materials/day-04/handouts/day-04-handout-01-simple-charts.html": "27eb884dd5d38709d287541fe379782ae8f1b19b6493682180dd6f459ae80fb7",
     "materials/day-05/handouts/day-05-handout-01-simple-linear-regression.html": "b97c30ad00ab697dac70284fc27f673d724b11ef20a0e819ac5a245e40019d54",
     "materials/day-06/handouts/day-06-handout-01-multiple-linear-regression-and-metrics.html": "201f5cb7fe536b75c859a05ec47da01cf87048679563f3c9bdefef75b3af3834",
-    "materials/day-07/handouts/day-07-handout-01-logistic-regression-and-metrics.html": "bdbe68bde42cc5d88f174d17e6546c57b6cc39a0f66f04a125ea1fb822b803ef",
+    "materials/day-07/handouts/day-07-handout-01-logistic-regression-and-metrics.html": "28f325ce040953f4f6de495b7350fbb065d7e06cdae480e160ed28cd58af0d12",
     "materials/day-08/handouts/day-08-handout-01-perceptron-and-ann.html": "a919c1ecff50c30d55a127bbf137958ca9a397a1a1fb1419899ebdcbc41d3cfe",
     "materials/day-09/handouts/day-09-handout-01-cnn-and-image-classification.html": "adf95bd10fb4428ae191e1ac5fba9cd40f4d378c1fb65ca8e26dcbb14539f129",
     "materials/day-10/handouts/day-10-handout-01-rnn-and-text-sequences.html": "ce10da4f0f7e0208debdea0315ac81f7d7fef6f4f1b05d3d866d72fb43b41e4a",
@@ -71,8 +71,8 @@
     "day-06/notebooks/multiple-linear-regression.ipynb": "8629820d1cca8f80724b2ac26ea31f19837f88ae108edc730c235139275bdf0e",
     "day-06/notebooks/placement.csv": "513eafba3ba990c148b82802f3b82c0c67bb9a7689d30af54b3931a9a771b783",
     "day-06/notebooks/regression-metrics.ipynb": "e7caabd6f014c434ccb00987fe9cb79b840d3746300679616962390a665cd445",
-    "day-07/handout.pdf": "1016c92e28def56372d07c3adcf811a7ba9b746a638aa3b6c5dd8edcbbf11996",
-    "day-07/notebooks/practice.ipynb": "ba0a65d506babf54e7b763ca1347d053954008521466870701cc481273171e94",
+    "day-07/handout.pdf": "feb32cb7e58e8fd2a0f52f6331bbf2247360cf23d500d03c90dc38f965e20fd3",
+    "day-07/notebooks/practice.ipynb": "a1335376fc0ae3773aa65f8127cc8f0d3fe08b804df16d652bee791a1d7d6e89",
     "day-08/handout.pdf": "4d3f8085d83948c731651ca0e57459b34055807198ce0da54526f722b6236271",
     "day-08/notebooks/practice.ipynb": "939a516185ef5704b5fc62d3d3c2b66e074397fd6375397c1018507ab744a7d5",
     "day-09/assets/inputimage.png": "32be09e3bc50420e11c5de19bbc91f9faa75a650e6657c01eedfe0fd611e3c8d",
