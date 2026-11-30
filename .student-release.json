@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "source_commit": "fe016f3",
+  "source_commit": "899aed3",
   "handout_sources": {
     "materials/day-01/handouts/day-01-handout-01-setup-and-ai-foundations.html": "e63db191ba159a315b0487baa8b4ee5832dc8d06bf23fc75666dac3aa777a543",
     "materials/day-02/handouts/day-02-handout-01-python-essentials.html": "70a145755c99401d6708d5ce9fe933166ebd44df2da618380f12f70541f3507f",
@@ -11,7 +11,7 @@
     "materials/day-07/handouts/day-07-handout-01-logistic-regression-and-metrics.html": "28f325ce040953f4f6de495b7350fbb065d7e06cdae480e160ed28cd58af0d12",
     "materials/day-08/handouts/day-08-handout-01-perceptron-and-ann.html": "ea2b2479c71bea2131c1231a88b99e555220315a5b7f80f7d465c59c47b3c8e6",
     "materials/day-09/handouts/day-09-handout-02-getting-started-with-ollama.html": "333572d2a479bae3289543ad0288a329c8e4553259b967412018ab5791f91cff",
-    "materials/day-10/handouts/day-10-handout-01-langchain-getting-started-and-prompt-templates.html": "4566026d62a747899bd95f28deaa85f84227b5bdf3e05d326df3a78226b04272",
+    "materials/day-10/handouts/day-10-handout-01-langchain-getting-started-and-prompt-templates.html": "711fbd0fdc3162e35dc23014bf9a2fa041cee5a9a52f4f714a98f464f53881e9",
     "materials/day-11/handouts/day-11-handout-01-sequential-lcel-chains.html": "586da0a84ba81d0beb46d998bd01e5e9048d18a203b002bfa191fa41a681b787",
     "materials/day-12/handouts/day-12-handout-01-parallel-and-router-chains.html": "8372b83b6c8a8138a866fe8b115d2d46155288305a44f4035f21fb29388b0fb4",
     "materials/day-13/handouts/day-13-handout-01-structured-output-and-validation.html": "7e44afb7712874ccd33b13242a91110b2cd33612a512a229628b4117eadb6754",
@@ -67,7 +67,7 @@
     "day-09/assets/modelfile.txt": "5848e52ecbb3616e28c8d642d351be2900fddc4f4d7593a73ec1f907d4a72632",
     "day-09/assets/ollama commands.md": "0631e9036d0b4751ce1c48f620ff7c49ebe46c5affde532c0b2869292923e135",
     "day-09/handout.pdf": "d797ee9a1440eee273cb7f1bc38b1457413d2761d8672c18527278a9b1e7274d",
-    "day-10/handout.pdf": "8de9c2a620ab00488264a07a2174235896a3abcaf07681cd3f5a53b0d47a236c",
+    "day-10/handout.pdf": "835668cd0325fd720f4023b954ddafb43dd92a00ba42c70533e60c29637daa7d",
     "day-10/notebooks/practice.ipynb": "f21ccb3d36c27f3d70ca4d285be59f17e8f9ec821a5293dbb4451e2205d979c2",
     "day-11/handout.pdf": "859a6b08acbbd2e251c068dd96f3de261a96ddcd55a3adcf7d36414f7132656b",
     "day-11/notebooks/practice.ipynb": "3afffda8cff0ebdc3e47b3abc1a435356e64c602ee36c403c72b0c045d6cf328",
