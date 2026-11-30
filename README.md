@@ -16,7 +16,7 @@ Double-click `start-notebooks.cmd` to open Jupyter with this environment. Open a
 
 ## Set up local AI models
 
-Install and open Ollama before Day 15. Run these commands once to download the two course models:
+Install and open Ollama before Day 9. Run these commands once to download the two course models:
 
 ```powershell
 ollama pull llama3.2
@@ -25,8 +25,6 @@ ollama list
 ```
 
 `llama3.2` writes replies. `nomic-embed-text` turns text into number vectors for search. Keep Ollama open while you use these lessons.
-
-For Day 9, follow [the image data steps](day-09/data/README.md) first. Image training takes longer than the small table lessons.
 
 ## Lessons
 
@@ -40,12 +38,12 @@ For Day 9, follow [the image data steps](day-09/data/README.md) first. Image tra
 | 06 | Multiple Linear Regression and Regression Metrics | [Handout](day-06/handout.pdf) / [Notebook 1](day-06/notebooks/multiple-linear-regression.ipynb) / [Notebook 2](day-06/notebooks/regression-metrics.ipynb) |
 | 07 | Logistic Regression: Choose a Class | [Handout](day-07/handout.pdf) / [Notebook](day-07/notebooks/practice.ipynb) |
 | 08 | Neural Networks: From Inputs to Predictions | [Handout](day-08/handout.pdf) / [Notebook](day-08/notebooks/practice.ipynb) |
-| 09 | Getting Started with Ollama | [Handout](day-09/cnn-and-image-classification.pdf) / [Handout](day-09/getting-started-with-ollama.pdf) / [Notebook](day-09/notebooks/practice.ipynb) |
+| 09 | Getting Started with Ollama | [Handout](day-09/ollama-local-models.pdf) / [Handout](day-09/getting-started-with-ollama.pdf) / [Notebook](day-09/notebooks/practice.ipynb) |
 | 10 | Day 10 | [Handout](day-10/handout.pdf) / [Notebook](day-10/notebooks/practice.ipynb) |
 | 11 | Day 11 | [Handout](day-11/handout.pdf) / [Notebook](day-11/notebooks/practice.ipynb) |
-| 12 | Day 12 | [Handout](day-12/handout.pdf) |
-| 13 | Day 13 | [Handout](day-13/handout.pdf) |
-| 14 | Day 14 | [Handout](day-14/handout.pdf) |
+| 12 | Day 12 | [Handout](day-12/handout.pdf) / [Notebook](day-12/notebooks/practice.ipynb) |
+| 13 | Day 13 | [Handout](day-13/handout.pdf) / [Notebook](day-13/notebooks/practice.ipynb) |
+| 14 | Day 14 | [Handout](day-14/handout.pdf) / [Notebook](day-14/notebooks/practice.ipynb) |
 | 15 | Day 15 | [Handout](day-15/handout.pdf) / [Notebook](day-15/notebooks/practice.ipynb) |
 | 16 | Day 16 | [Handout](day-16/handout.pdf) / [Notebook](day-16/notebooks/practice.ipynb) |
 | 17 | Day 17 | [Handout](day-17/handout.pdf) / [Notebook](day-17/notebooks/practice.ipynb) |
@@ -67,26 +65,17 @@ For Day 9, follow [the image data steps](day-09/data/README.md) first. Image tra
 | 33 | Day 33 | [Handout](day-33/handout.pdf) / [Notebook](day-33/notebooks/practice.ipynb) |
 | 34 | Day 34 | [Handout](day-34/handout.pdf) / [Notebook](day-34/notebooks/practice.ipynb) |
 | 35 | Day 35 | [Handout](day-35/handout.pdf) / [Notebook](day-35/notebooks/practice.ipynb) |
-| 36 | Day 36 | [Handout](day-36/handout.pdf) / [Notebook](day-36/notebooks/practice.ipynb) |
-| 37 | Day 37 | [Handout](day-37/handout.pdf) / [Notebook](day-37/notebooks/practice.ipynb) |
-| 38 | Day 38 | [Handout](day-38/handout.pdf) / [Notebook](day-38/notebooks/practice.ipynb) |
-| 39 | Day 39 | [Handout](day-39/handout.pdf) / [Notebook](day-39/notebooks/practice.ipynb) |
-| 40 | Day 40 | [Handout](day-40/handout.pdf) / [Notebook](day-40/notebooks/practice.ipynb) |
-| 41 | Day 41 | [Handout](day-41/handout.pdf) / [Notebook](day-41/notebooks/practice.ipynb) |
-| 42 | Day 42 | [Handout](day-42/handout.pdf) / [Notebook](day-42/notebooks/practice.ipynb) |
-| 43 | Day 43 | [Handout](day-43/handout.pdf) / [Notebook](day-43/notebooks/practice.ipynb) |
-| 44 | Day 44 | [Handout](day-44/handout.pdf) / [Notebook](day-44/notebooks/practice.ipynb) |
 
 ## Run the two apps
 
 From this repo folder, run one command at a time:
 
 ```powershell
-.\.venv\Scripts\python.exe -m streamlit run day-26/app.py
-.\.venv\Scripts\python.exe -m streamlit run day-43/app.py
+.\.venv\Scripts\python.exe -m streamlit run day-17/app.py
+.\.venv\Scripts\python.exe -m streamlit run day-34/app.py
 ```
 
-Day 26 is a chat app. Day 43 reads a PDF resume and returns data. Use the fictional resumes in its assets folder for practice.
+Day 17 is a chat app. Day 34 reads a PDF resume and returns data. Use the fictional resumes in its assets folder for practice.
 
 ## Get class updates
 
