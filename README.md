@@ -44,7 +44,7 @@ ollama pull nomic-embed-text
 | 10 | Connect Python to Ollama and Reuse Prompts | [Handout](day-10/handout.pdf) / [Notebook](day-10/notebooks/practice.ipynb) |
 | 11 | Join Steps Into a Chain | [Handout](day-11/handout.pdf) / [Notebook](day-11/notebooks/practice.ipynb) |
 | 12 | Output Parsing and Chat Message Memory | [Handout](day-12/handout.pdf) / [Notebook](day-12/notebooks/practice.ipynb) |
-| 13 | Turn Replies Into Checked Data | [Handout](day-13/handout.pdf) / [Notebook](day-13/notebooks/practice.ipynb) |
+| 13 | Chatbot with LangChain and Streamlit | [Handout](day-13/handout.pdf) / [App code](day-13/app.py) / [Setup](day-13/README.md) |
 | 14 | Keep a Conversation's History | [Handout](day-14/handout.pdf) / [Notebook](day-14/notebooks/practice.ipynb) |
 | 15 | Build a Chatbot Students Can Use | [Handout](day-15/handout.pdf) / [Notebook](day-15/notebooks/practice.ipynb) |
 | 16 | Read a PDF Before Asking an LLM | [Handout](day-16/handout.pdf) / [Notebook](day-16/notebooks/practice.ipynb) |
@@ -71,11 +71,11 @@ ollama pull nomic-embed-text
 From this repo folder, run one command at a time:
 
 ```powershell
-.\.venv\Scripts\python.exe -m streamlit run day-15/app.py
+.\.venv\Scripts\python.exe -m streamlit run day-13/app.py
 .\.venv\Scripts\python.exe -m streamlit run day-32/app.py
 ```
 
-Day 15 is a chat app. Day 32 reads a PDF resume and returns data. Use the fictional resumes in its assets folder for practice.
+Day 13 is a chat app. Day 32 reads a PDF resume and returns data. Use the fictional resumes in its assets folder for practice.
 
 ## Get class updates
 
