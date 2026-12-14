@@ -45,7 +45,7 @@ ollama pull nomic-embed-text
 | 11 | Join Steps Into a Chain | [Handout](day-11/handout.pdf) / [Notebook](day-11/notebooks/practice.ipynb) |
 | 12 | Output Parsing and Chat Message Memory | [Handout](day-12/handout.pdf) / [Notebook](day-12/notebooks/practice.ipynb) |
 | 13 | Chatbot with LangChain and Streamlit | [Handout](day-13/handout.pdf) / [App code](day-13/app.py) / [Setup](day-13/README.md) |
-| 14 | Keep a Conversation's History | [Handout](day-14/handout.pdf) / [Notebook](day-14/notebooks/practice.ipynb) |
+| 14 | Document Loaders | [Handout](day-14/handout.pdf) / [Notebook](day-14/notebooks/practice.ipynb) |
 | 15 | Build a Chatbot Students Can Use | [Handout](day-15/handout.pdf) / [Notebook](day-15/notebooks/practice.ipynb) |
 | 16 | Read a PDF Before Asking an LLM | [Handout](day-16/handout.pdf) / [Notebook](day-16/notebooks/practice.ipynb) |
 | 17 | Turn a Webpage Into Useful Text | [Handout](day-17/handout.pdf) / [Notebook](day-17/notebooks/practice.ipynb) |
