@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "source_commit": "dc4483500dc6f49b256f8ffccbb8934db8d49d61",
+  "source_commit": "be5404aeafaf17c662870cb0771f973d400bcc4c",
   "handout_sources": {
     "materials/day-01/handouts/day-01-handout-01-setup-and-ai-foundations.html": "e63db191ba159a315b0487baa8b4ee5832dc8d06bf23fc75666dac3aa777a543",
     "materials/day-02/handouts/day-02-handout-01-python-essentials.html": "70a145755c99401d6708d5ce9fe933166ebd44df2da618380f12f70541f3507f",
@@ -40,7 +40,7 @@
     ".gitattributes": "4a091101c6a289b531fb10d2ce38e2e80c76ea587a2879276726e5732e1308cf",
     ".gitignore": "cb9dec03d2534d498cafa8038b73c08fd1d067aa52aaf792f3caccb059223db8",
     ".vscode/settings.json": "cb39a3530fb2654b345a1b1d4ef6b6eeef9aa58524037bf661617d0c0a0e47ad",
-    "README.md": "8d2d96f46fcbb2ffde80bec5e3744474f0e3ff6381003c95990381b1b3822814",
+    "README.md": "4ca023321a825d79fcee7befc669a89e3486571dfcfab1db4d6f938cb7643f5d",
     "day-01/assets/setup-playlist-qr.png": "2d7ae6d9232cee3b92c52a35547c1ff568a1baecf31e709b769c9d8630ea4ae3",
     "day-01/handout.pdf": "28469c6cefdbc82b8b66f3a1425dbbbea421d311208adb2b9eaa2bbfb3062503",
     "day-02/handout.pdf": "bd79cc2e88365e23c68c2ac7a798629794703afc0a35bbe87cc6d21c4827ec81",
@@ -88,7 +88,6 @@
     "day-15/README.md": "532d6427177645295a38275bf4b35caf83c258648d715ea48cd12cf608638258",
     "day-15/app.py": "74ab3eef4efadc0413b1fd61f5d76034b294623718b66771bd05547124341cfd",
     "day-15/handout.pdf": "362e9997ee9849c0805ad8111dc02d5d6e7046cfae3fd9dc11e5af245c3ea046",
-    "day-15/notebooks/practice.ipynb": "95d7b5b1ca3f83c71370ac787efef2c4e068047305a1ac97c73f0acc209e7d00",
     "day-16/assets/timetable.pdf": "6918c222b1eb8788c545e1a33c6ec0d18b41bc726bcbf4663d85991107f8ce60",
     "day-16/handout.pdf": "ea4aa5cf497ece03ad32f02e6e866c6f22d08525e761bb453c1009d78c3063ea",
     "day-16/notebooks/practice.ipynb": "7ad7e180b906d5deb370e50193c43737b35b09cce066e4f5004ffc589140c904",
